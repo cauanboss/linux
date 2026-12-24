@@ -24,7 +24,7 @@ Registro cronológico de ferramentas instaladas no Arch Linux (CachyOS).
 - 2026-07-07 — ente auth (io.ente.auth) — autenticador 2FA
 - 2026-07-07 — localsend (org.localsend.localsend_app) — compartilhamento de arquivos na rede local
 - 2026-07-07 — linux toys (linuxtoys) — conjunto de utilitários Linux via `linux.toys/install.sh`
-- 2026-07-09 — rtk (rtk-ai/rtk) — CLI proxy que reduz consumo de tokens LLM em 60-90%
+- 2026-07-09 — rtk (cliffano/rtk via npm, v4.2.0 ~/n/bin/rtk) — release tool (semver/changelog/git tag). Obs.: NÃO é o rtk-ai/rtk (token killer) que as skills antigas documentavam; token killer desinstalado
 - 2026-07-12 — firefox — navegador web
 - 2026-07-12 — paru — AUR helper alternativo
 - 2026-07-13 — rclone — sync de cloud (Google Drive, etc)
@@ -107,3 +107,9 @@ Registro cronológico de ferramentas instaladas no Arch Linux (CachyOS).
   - Solução: usar o kitten antes do ssh:
     `kitten ssh user@host`
     (equivalente: `kitty +kitten ssh user@host`)
+
+- 2026-08-15 — goenv (go-nv/goenv) — gerenciador de versões do Go (clone em ~/.goenv; init no fish config)
+- 2026-08-15 — gwenview — visualizador de imagens padrão (substitui brave-browser para abrir fotos)
+  - Já instalado (pacman, KDE); configurado como default via:
+    `xdg-mime default org.kde.gwenview.desktop image/jpeg image/png image/gif image/webp image/bmp image/tiff image/avif image/svg+xml image/x-portable-pixmap image/x-xcf image/heic image/heif`
+  - Arquivo: `~/.config/mimeapps.list` → seção [Default Applications]
